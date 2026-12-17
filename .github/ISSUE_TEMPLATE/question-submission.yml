@@ -1,0 +1,23 @@
+name: Question Submission
+description: Suggest a question for an upcoming episode or guest.
+body:
+  - type: markdown
+    attributes:
+      value: "This is a public thread. Do not include private or identifying details about listeners or guests."
+  - type: input
+    id: episode
+    attributes:
+      label: Episode or guest
+      description: Link the episode notes or related issue if you have them.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question for the show
+      description: Write the question as you would like the host to ask it.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Why ask, and what should we read first?
+      description: Give any helpful context. For factual claims, link an original source and identify the relevant page or timestamp if available.

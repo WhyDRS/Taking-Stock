@@ -73,7 +73,7 @@ For ideas that aren't fully formed or need community input, use **Discussions**.
 
 1. **Navigate to the Repository**:
 
-   - Go to [Our Podcast Repo](https://github.com/YourUsername/YourRepo).
+   - Go to [Our Podcast Repo](https://github.com/WhyDRS/Taking-Stock).
 
 2. **Go to the Issues Tab**:
 
@@ -107,7 +107,7 @@ You can contribute content directly through the GitHub website:
 
 1. **Navigate to the Repository**:
 
-   - Go to [Our Podcast Repo](https://github.com/YourUsername/YourRepo).
+   - Go to [Our Podcast Repo](https://github.com/WhyDRS/Taking-Stock).
 
 2. **Fork the Repository**:
 

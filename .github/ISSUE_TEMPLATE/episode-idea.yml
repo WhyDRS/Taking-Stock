@@ -1,0 +1,23 @@
+name: Episode Idea
+description: Suggest a topic or angle for a Taking Stock episode.
+body:
+  - type: markdown
+    attributes:
+      value: "This is a public thread. Please omit private contact details, account information, and unpublished documents."
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should Taking Stock cover?
+      description: Describe the topic and what listeners would learn.
+    validations:
+      required: true
+  - type: textarea
+    id: questions
+    attributes:
+      label: Questions or angles to explore
+      description: Suggest a few questions or explain what could make the discussion useful.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources and background
+      description: If you have sources, link original material such as a filing, rule, transcript, or study. Give a page, section, or timestamp for each claim where possible.
