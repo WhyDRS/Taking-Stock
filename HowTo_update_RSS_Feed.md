@@ -16,3 +16,5 @@
 - Community links can be left as is
 - Links and resources: each link needs a title above it. Links are currently displayed as the exact links they are for transparency. Be sure to put the link in as the hyperlink as well as the text. eg: < a href="https://www.youtube.com/@XXIMpod" >https://www.youtube.com/@XXIMpod < /a >
 - Special thanks can be left as is
+
+For storage estimates and moving already-published episodes, see the [episode storage guide](episode-storage.md).
