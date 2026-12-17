@@ -58,3 +58,7 @@ Check the box next to “Local node” and then press apply to pin an item.
 Once you are finished pinning the files, you should eventually see a pin icon next to the files that are pinned. Success!
 
 ![image](https://github.com/user-attachments/assets/f2e05d05-f262-4bc5-a6f7-cca75250cf32)
+
+## Podcast website
+
+The standalone [Taking Stock site](site/) previews the published audio and archive. See the [site instructions](site/README.md) to preview or refresh it.

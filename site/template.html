@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Taking Stock is a WhyDRS podcast about direct registration, self-custody, and how financial markets work.">
+<meta name="theme-color" content="#171a17">
+<title>Taking Stock · A WhyDRS podcast</title>
+<link rel="icon" href="assets/taking-stock.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+<a class="skip" href="#archive">Skip to episodes</a>
+<header class="shell">
+  <a class="wordmark" href="./"><span>◉</span> TAKING STOCK</a>
+  <nav aria-label="Main"><a href="#archive">Episodes</a><a href="#listen">Subscribe</a></nav>
+</header>
+<main class="shell">
+<section class="hero">
+  <div class="hero-copy"><p class="eyebrow">THE WHYDRS PODCAST <span aria-hidden="true">↘</span></p>
+  <h1>Taking<br><em>Stock.</em></h1>
+  <p class="lede">A show about who holds your shares and why that matters.</p>
+  <p class="sublede">Conversations on direct registration, self-custody, and the mechanics of financial markets.</p>
+  <a class="action" href="#featured">Listen to an episode <span aria-hidden="true">↓</span></a></div>
+  <div class="signal" aria-hidden="true"><div class="grid-mark">S / 01</div><div class="disc"><span></span></div><div class="signal-label">INDEPENDENT · COMMUNITY RADIO</div></div>
+</section>
+<section id="featured" class="featured" aria-labelledby="featured-title">
+  <div class="feature-copy"><p class="eyebrow">FEATURED FROM THE PUBLISHED FEED</p>
+    <h2 id="featured-title">@@TITLE@@</h2>
+    <p id="feature-meta">Episode @@EP@@ · @@MERGED_DATE@@</p>
+    <p id="feature-description">@@DESC@@</p>
+  </div>
+  <div class="player"><img src="assets/taking-stock.png" alt="" width="76" height="76"><div>
+    <p id="now-playing" aria-live="polite">Episode @@EP@@</p>
+    <audio id="audio" aria-label="Episode audio player" controls preload="none" src="@@AUDIO@@"></audio>
+    <a id="media-link" href="@@AUDIO@@">Open source audio</a>
+    <p id="audio-error" role="status" hidden>Audio is temporarily unavailable. Try the source audio or use the podcast links below.</p>
+  </div></div>
+</section>
+<section id="archive" aria-labelledby="archive-title">
+  <p class="eyebrow">THE BACK CATALOG</p><h2 id="archive-title">Episode archive</h2>
+  <div id="filters" class="filters" hidden>
+    <label>Search episodes<input id="query" type="search" placeholder="Topic, guest, or episode"></label>
+    <label>Year<select id="year"><option value="">All years</option>@@YEARS@@</select></label>
+    <button id="clear" type="button">Reset</button>
+  </div>
+  <p id="results" role="status">@@COUNT@@ episodes. Archive editions may use IPFS gateways.</p>
+  <p id="empty" hidden>No episodes match. Try a different word or year.</p>
+  <div class="episode-grid" id="episodes">@@ARCHIVE@@</div>
+</section>
+<section id="listen" class="subscribe" aria-labelledby="subscribe-title">
+  <p class="eyebrow">TAKE IT WITH YOU</p><h2 id="subscribe-title">Follow the show.</h2>
+  <a class="action" href="https://linktr.ee/takingstockpodcast">Official listening links ↗</a>
+  <a class="plain" href="https://taking-stock.github.io/RSSfeed/Taking-Stock-RSS-Feed.xml">Subscribe by RSS ↗</a>
+</section>
+</main>
+<footer class="shell"><a href="https://www.whydrs.org/">WhyDRS.org ↗</a><a href="https://github.com/WhyDRS/Taking-Stock">Source and episode notes ↗</a><span>Podcast, not investment advice.</span></footer>
+</html>
