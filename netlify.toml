@@ -1,0 +1,4 @@
+[build]
+  base = "."
+  command = "mkdir -p .netlify-publish && cp site/index.html site/site.js site/style.css .netlify-publish/ && cp -R site/assets .netlify-publish/ && test -s .netlify-publish/index.html"
+  publish = ".netlify-publish"
